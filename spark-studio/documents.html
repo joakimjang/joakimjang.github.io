@@ -28,4 +28,4 @@ if(type==='e'){if(mode==='form'){h+='<h3>프로젝트 공통정보</h3>'+table([
 else{h+='<p>참고: 「예술인 IP 플랫폼 구축 크레딧 분석」의 계약·운영 규정에 기초하여 SPARK Studio의 전 장르 및 ESG 검수 표준에 맞춘 시연용 검토본입니다.</p>'+table(['기본 항목','검토용 기입란'],[['문서번호 / 버전','[프로젝트 ID]-[문서번호]-v0.1'],['계약 당사자','[기업/Creator/파트너] · C-Cube Ltd.'],['프로젝트 및 날짜','[프로젝트명] · [YYYY-MM-DD]']]);for(let c of o.clauses)h+='<div class="clause"><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p></div>';if(i===0||i===1||i===2||i===5)h+='<h3>별첨 및 전자계약 검토</h3>'+table(['첨부','확정할 내용'],[['과업·IP 명세','[장르·산출물·권리자·매체·기간·금액]'],['검수·지급','[일정·근거·상태]'],['서명·날인','[당사자 대표 / 서명일 / 권한 확인]']])+'<p><strong>서명 상태: 미체결 · 열람만 가능</strong></p><p>정식 서비스에서는 관리자 검토 → 서명 링크 발송 → 당사자 전자서명 → 체결본 검증·보관. 이 화면은 서명을 수집하지 않습니다.</p>'}
 detail.innerHTML=h;detail.scrollIntoView({block:'nearest',behavior:'smooth'});}
 display('e',0);
-</script></body></html>
+</script><link rel="stylesheet" href="./studio.css"><script src="./studio.js"></script></body></html>
